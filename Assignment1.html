@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>TechFest 2026-College Event Registration</title>
+</head>
+<body>
+  <header>
+    <h1>TechFest 2026: Annual Inter-College Tech and Innovation Meet</h1>
+    <p> Join students across departments for two days of coding sprints, robotics showcases, technical talks, and creative competitions on campus. </p>
+    <nav>
+      <a href="home">Home</a> | <a href="about">About Event</a> | <a href="schedule">Schedule</a> | <a href="registration">Registration</a>
+    </nav>
+  </header>
+  <main>
+    <section >
+      <h2>Welcome to TechFest 2026</h2>
+      <p>Explore emerging technologies, collaborate with peers, and win exciting prizes across technical and non-technical tracks. </p>
+    <img src="https://images.unsplash.com/photo-1540575467063-178a50c2df87?auto=format&fit=crop&w=900&q=80" alt="Students gathered at a college tech conference and seminar hall"/>
+    </section>
+    <section>
+      <h2>About Event and Program Activities</h2>
+      <p> TechFest brings together undergraduate and postgraduate students to build practical solutions and demonstrate creativity. </p>
+      <h3>Activities Included in the Program</h3>
+      <ul>
+        <li>24-Hour Hackathon</li>
+        <li>Line-Following and Sumo Robotics Challenge</li>
+        <li>UI/UX Design Sprint</li>
+        <li>AI and Cloud Computing Keynote Session</li>
+        <li>Technical Quiz and Debugging Contest</li>
+      </ul>
+    </section>
+    <section>
+      <h2>Event Schedule</h2>
+      <table border="1">
+          <tr>
+            <th>Event Name</th>
+            <th>Date</th>
+            <th>Time</th>
+            <th>Venue</th>
+          </tr>
+          <tr>
+            <td>AI and Cloud Computing Keynote Session</td>
+            <td>15 December 2026</td>
+            <td>10:00 AM-11:30 AM</td>
+            <td>Main Auditorium</td>
+          </tr>
+          <tr>
+            <td>24-Hour Hackathon (Kickoff)</td>
+            <td>15 December 2026</td>
+            <td>12:30 PM-02:00 PM</td>
+            <td>Computer Science Block, Lab 1</td>
+          </tr>
+          <tr>
+            <td>UI/UX Design Sprint</td>
+            <td>16 December 2026</td>
+            <td>09:30 AM-12:30 PM</td>
+            <td>Design Studio, Room 204</td>
+          </tr>
+          <tr>
+            <td>Robotics Challenge and Prize Distribution</td>
+            <td>16 December 2026</td>
+            <td>02:00 PM-05:00 PM</td>
+            <td>Central Quadrangle</td>
+          </tr>
+      </table>
+    </section>
+    <section>
+      <h2>Event Registration Form</h2>
+      <div>
+      <form>
+          <label for="full-name">Full Name:</label><br>
+          <input type="text" id="full-name" name="fullName"/><br>
+          <label for="email">Email:</label><br>
+          <input type="email" id="email" name="email"/><br>
+          <label for="phone">Phone Number:</label><br>
+          <input type="number" id="phone" name="phone"/>
+          <p> Gender: </p>
+          <input type="radio" id="gender-male" name="gender" value="Male"/>
+          <label for="gender-male">Male</label>
+          <input type="radio" id="gender-female" name="gender" value="Female"/>
+          <label for="gender-female">Female</label>
+          <input type="radio" id="gender-other" name="gender" value="Other"/>
+          <label for="gender-other">Other</label><br><br>
+          <label for="course-dept">Course/Department:</label><br>
+          <input type="text" id="course-dept" name="courseDepartment"/> <br><br>
+          <label for="event-selection">Event Selection:</label>
+          <select name="event" id="event-selection" name="eventSelection">
+            <option value="hackathon">24-Hour Hackathon</option>
+            <option value="robotics">Robotics Challenge</option>
+            <option value="ui-ux">UI/UX Design Sprint</option>
+            <option value="keynote">AI and Cloud Computing Keynote</option>
+            <option value="debugging">Technical Quiz and Debugging Contest</option>
+          </select><br><br>
+          <label for="comments">Message/Comments:</label>
+          <textarea placeholder="Any team details, dietary notes, or questions..."></textarea><br><br>
+        <button type="submit">Submit</button>
+        <button type="reset">Reset</button>
+      </form>
+      </div>
+    </section>
+  </main>
+  <footer>
+    <p>2026 TechFest Organizing Committee. All rights reserved.</p>
+  </footer>
+</body>
+</html>
